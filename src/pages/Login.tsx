@@ -16,7 +16,7 @@ export const Login = () => {
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
     
-    const API_BASE_URL = 'https://portfoliofs-production.up.railway.app/api';
+    const API_BASE_URL = import.meta.env.VITE_API_URL;
 
     const executeLogin = async (credentials: any) => {
         setError('');

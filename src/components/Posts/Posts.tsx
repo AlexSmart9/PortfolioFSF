@@ -27,7 +27,6 @@ export const Posts = () => {
 
     const endpoint = 'posts'
 
-    const API_BASE_URL = 'https://portfoliofs-production.up.railway.app/api/';
 
     // Initialize CRUD hook
 
@@ -37,7 +36,7 @@ export const Posts = () => {
         create,
         update,
         destroy,
-    } = useCrud(API_BASE_URL);
+    } = useCrud();
 
     const getData = async () => {
         try {

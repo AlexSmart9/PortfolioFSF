@@ -24,7 +24,6 @@ export const Skills = () => {
     const [selectedSkill, setSelectedSkill] = useState<Skill | null>(null);
     const [deleteId, setDeleteId] = useState<any | null>(null)
 
-    const API_BASE_URL = 'https://portfoliofs-production.up.railway.app/api/';
 
     const endpoint = 'skills';
 
@@ -36,7 +35,7 @@ export const Skills = () => {
         create,
         update,
         destroy,
-    } = useCrud(API_BASE_URL);
+    } = useCrud();
 
 
     

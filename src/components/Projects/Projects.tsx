@@ -26,7 +26,7 @@ export const Projects = () => {
     const [selectedProject, setSelectedProject] = useState<Project | null>(null);
     const [deleteId, setDeleteId] = useState<any | null>(null);
 
-    const API_BASE_URL = 'https://portfoliofs-production.up.railway.app/api/';
+    
 
     const endpoint = 'projects';
 
@@ -36,7 +36,7 @@ export const Projects = () => {
         create,
         update,
         destroy,
-    } = useCrud(API_BASE_URL);
+    } = useCrud();
 
     const getData = async () => {
 

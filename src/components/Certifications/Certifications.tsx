@@ -26,7 +26,7 @@ export const Certifications = () => {
     const [selectedCertification, setSelectedCertification] = useState<Certification | null>(null);
     const [deleteId, setDeleteId] = useState<any | null>(null);
 
-    const API_BASE_URL = 'https://portfoliofs-production.up.railway.app/api/';
+
 
     const endpoint = 'certifications';
 
@@ -38,7 +38,7 @@ export const Certifications = () => {
         create,
         update,
         destroy,
-    } = useCrud(API_BASE_URL);
+    } = useCrud();
 
 
     const getData = async () => {
