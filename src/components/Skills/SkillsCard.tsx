@@ -70,13 +70,13 @@ export const SkillCard = ({skill, onEdit, onDelete}: SkillCardProps) => {
                         <button 
                             className={styles.editBtn}
                             onClick={onEdit}
-                            arial-label={`Update ${skill.name}`}
+                            aria-label={`Update ${skill.name}`}
                         >
                             <BiIcons.BiEdit size={30} />
                         </button>
                         <button 
                             onClick={onDelete}
-                            arial-label={`Delete ${skill.name}`}
+                            aria-label={`Delete ${skill.name}`}
                             className={styles.deleteBtn}
                         >
                             <BiIcons.BiTrash size={30} />
